@@ -6,7 +6,7 @@
 * Provide a Projected Points list of players with Positions
 
 ## Current WIP:
-* Testing Scoring Formula
+* Testing Scoring Formula and Seeding
 * Finish Glossary
 
 ## Future:

@@ -1,5 +1,14 @@
 Goal: Recreate Mr.CheatSheets draft excel as a web app in python.
 
-Current:
+Done: 
+-Score Setting Page
+-Seed Cario Projections
+-Provide a Projected Points list of players with Positions
+
+Current WIP:
+-Testing Scoring Formula
+-Finish Glossary
 
 Future:
+-Player Search with Player Page
+-Positional Projections
